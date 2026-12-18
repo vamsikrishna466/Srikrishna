@@ -174,37 +174,6 @@ processGrid.innerHTML=steps.map((x,i)=>`<div class="step card"><b>${String(i+1).
 const clients=[["Surya Shakthi Solar Systems","Solar",1],["KR Electronics","Home Appliances Spares",2],["Great Oaks Play School","Play School",3],["P&P Connekts","Digital Marketing Agency",4],["Geethika Heart Care Center","Hospital Services",5],["Tiny Champs","Play School",6],["Red Bricks Developers","Real Estate",7],["Mega Infracon","Construction Company",8],["AasriCulture","Social Media Growth Channel",9],["Nexora Global Consultancy","Overseas Education & Employment Consultancy",10]];
 clientGrid.innerHTML=clients.map((x,i)=>`<article class="client card" onclick="openClient(${i})" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openClient(${i})"><img src="assets/client-${x[2]}${x[2]===10?'.png':'.jpg'}" alt="${x[0]} logo"><h3>${x[0]}</h3><span>${x[1]}</span><div class="clientHint">Click to view full case study</div></article>`).join("");
 
-const celebImages = {
-  "celebrity-1.jpg": "assets/celebrity-1.jpg",
-  "celebrity-2.jpg": "assets/celebrity-2.jpg",
-  "celebrity-3.jpg": "assets/celebrity-3.jpg",
-  "celebrity-4.jpg": "assets/celebrity-4.jpg",
-  "celebrity-5.jpg": "assets/celebrity-5.jpg",
-  "celebrity-6.jpg": "assets/celebrity-6.jpg",
-  "celebrity-7.jpg": "assets/celebrity-7.jpg",
-  "celebrity-8.jpg": "assets/celebrity-8.jpg",
-  "celebrity-9.jpg": "assets/celebrity-9.jpg",
-  "celebrity-10.jpg": "assets/celebrity-10.jpg",
-  "celebrity-11.jpg": "assets/celebrity-11.jpg",
-  "celebrity-12.jpg": "assets/celebrity-12.jpg",
-  "celebrity-13.jpg": "assets/celebrity-13.jpg",
-};
-
-const clientImages = {
-  "client-1.jpg": "assets/client-1.jpg",
-  "client-2.jpg": "assets/client-2.jpg",
-  "client-3.jpg": "assets/client-3.jpg",
-  "client-4.jpg": "assets/client-4.jpg",
-  "client-5.jpg": "assets/client-5.jpg",
-  "client-6.jpg": "assets/client-6.jpg",
-  "client-7.jpg": "assets/client-7.jpg",
-  "client-8.jpg": "assets/client-8.jpg",
-  "client-9.jpg": "assets/client-9.jpg",
-  "client-10.png": "assets/client-10.png",
-};
-
-const founderImage = "assets/founder.jpg";
-
 // Celebrity Promotions Data — FROM EXCEL (13 promotions)
 const celebs = [
   {
